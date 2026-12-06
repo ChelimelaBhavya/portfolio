@@ -3,6 +3,7 @@
   "role": "Java Backend & Full-Stack Developer • B.Tech CSE (AI & ML)",
   "location": "Hyderabad, India",
   "availability": "Open to 2027 backend & SWE internships",
+  "openToWork": true,
   "bio": "I build full-stack and cloud applications end to end: REST APIs, relational schemas, and responsive React interfaces. Java 21, Spring Boot and PostgreSQL are my core stack.",
   "philosophy": "I like building things end to end, then tightening them: clear APIs, honest schemas, and interfaces that stay readable.",
   "focus": "Full-stack projects with Java 21, Spring Boot and React, and preparing for 2027 internships.",
