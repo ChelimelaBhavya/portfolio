@@ -1,5 +1,5 @@
 {
-  "name": "Anuganti Nikhil",
+  "name": "Chelimela Bhavya",
   "role": "Java Backend & Full-Stack Developer • B.Tech CSE (AI & ML)",
   "location": "Hyderabad, India",
   "availability": "Open to 2027 backend & SWE internships",
@@ -8,7 +8,7 @@
   "philosophy": "I like building things end to end, then tightening them: clear APIs, honest schemas, and interfaces that stay readable.",
   "focus": "Full-stack projects with Java 21, Spring Boot and React, and preparing for 2027 internships.",
   "education": "B.Tech CSE (AI & ML), Semester 3.2",
-  "email": "nikhil.anuganti@example.com",
+  "email": "chelimelabhavya8@gmail.com",
   "resume": "",
   "socials": {
     "github": "https://github.com/anugantinikhil0812-code",
@@ -55,44 +55,6 @@
   "experience": [],
   "projects": [
     {
-      "slug": "jbrec-x1",
-      "title": "JBREC-X1: Event Management & Dynamic HUD System",
-      "hook": "Real-time, multi-device event management with live ticket scanning and validation.",
-      "category": "Full-Stack",
-      "stack": [
-        "Java 21",
-        "Spring Boot 3.x",
-        "Spring Data JPA",
-        "PostgreSQL",
-        "React.js",
-        "TypeScript"
-      ],
-      "impact": "Mobile scanners tested over an Ngrok HTTPS tunnel at zero cost",
-      "problem": "Events need ticket validation that stays correct when many devices act at the same time.",
-      "challenges": [
-        {
-          "t": "Many devices, one source of truth",
-          "s": "Spring Boot REST endpoints with role-based state management and request payload validation."
-        },
-        {
-          "t": "Traceability",
-          "s": "A relational schema in Spring Data JPA persists registrations and audit logs."
-        },
-        {
-          "t": "Testing on real phones",
-          "s": "Local services were exposed to mobile scanners through an Ngrok HTTPS tunnel."
-        }
-      ],
-      "flow": [
-        "React + TypeScript UI",
-        "Ngrok HTTPS tunnel",
-        "Spring Boot REST API",
-        "Spring Data JPA",
-        "PostgreSQL"
-      ],
-      "github": "https://github.com/anugantinikhil0812-code"
-    },
-    {
       "slug": "agrodirect",
       "title": "AgroDirect: Farm-to-Fork Marketplace",
       "hook": "A marketplace backend connecting farmers directly with consumers, with voice navigation in Telugu and Hindi.",
@@ -129,11 +91,11 @@
     }
   ],
   "theme": {
-    "name": "Charcoal & Pearl",
-    "bg": "#202833",
-    "fg": "#EAE0C8",
-    "accent": "#D4A857",
-    "panel": "#2E3A4C"
+    "name": "Navy & Coral",
+    "bg": "#0F1C2E",
+    "fg": "#F3EAD9",
+    "accent": "#EF7B5C",
+    "panel": "#1D3557"
   },
   "sections": {
     "about": true,
