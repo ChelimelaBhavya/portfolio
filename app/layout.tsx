@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
-import { Sora, Manrope, JetBrains_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 import Providers from '@/components/ui/Providers'
 import { P } from '@/data/portfolio'
-const disp = Sora({ subsets: ['latin'], weight: ['600', '700'], variable: '--font-disp' })
-const ui = Manrope({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-ui' })
-const jb = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-jb' })
+const disp = localFont({ src: './fonts/Sora.woff2', weight: '600 700', variable: '--font-disp' })
+const ui = localFont({ src: './fonts/Manrope.woff2', weight: '400 700', variable: '--font-ui' })
+const jb = localFont({ src: './fonts/JetBrainsMono.woff2', weight: '400 500', variable: '--font-jb' })
 const site = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
 const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: P.name, jobTitle: P.role, email: P.email, address: P.location, url: site, sameAs: Object.values(P.socials) }).replace(/</g, '\\u003c')
 export const metadata: Metadata = { metadataBase: new URL(site), title: `${P.name} | ${P.role}`, description: P.bio, openGraph: { title: P.name, description: P.bio } }
